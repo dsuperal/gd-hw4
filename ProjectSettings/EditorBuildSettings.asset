@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: accef57c9f4af414e81e558096f0717c
+  - enabled: 1
+    path: Assets/Scenes/FreeCell2D.unity
+    guid: 35ad267ecfe0afb42a0f16353cce9a7d
+  - enabled: 1
+    path: Assets/Scenes/FCRed.unity
+    guid: 176a49167269b8a41837b70637882fb0
+  - enabled: 1
+    path: Assets/Scenes/FCBlue.unity
+    guid: e13355a4468bb2449b16b55d69e83864
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
